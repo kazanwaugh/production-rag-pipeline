@@ -1,0 +1,20 @@
+[
+  {"split":"calibration","expected":"INTERNAL_RAG","query":"What percentage of traffic does a StageSignal staging canary deployment start with?"},
+  {"split":"calibration","expected":"INTERNAL_RAG","query":"Which TCP port does StageSignal accept RTMPS on?"},
+  {"split":"calibration","expected":"INTERNAL_RAG","query":"What are its system requirements?","history":["Tell me about Kubernetes Worker Nodes."]},
+  {"split":"calibration","expected":"INTERNAL_RAG","query":"When should I roll back a StageSignal encoder deployment for dropped frames?"},
+  {"split":"calibration","expected":"INTERNAL_RAG","query":"How long are StageSignal operational logs retained?"},
+  {"split":"calibration","expected":"INTERNAL_RAG","query":"How long are StageSignal staging rehearsal media files retained?"},
+  {"split":"calibration","expected":"WEB_FALLBACK","query":"What is the orbital period of Neptune around the Sun?"},
+  {"split":"calibration","expected":"WEB_FALLBACK","query":"Who wrote the novel Pride and Prejudice?"},
+  {"split":"calibration","expected":"WEB_FALLBACK","query":"What is the current stable version of Python?"},
+  {"split":"calibration","expected":"WEB_FALLBACK","query":"What are the official Kubernetes version skew policy rules for kubelet?"},
+  {"split":"calibration","expected":"WEB_FALLBACK","query":"How many regions does AWS currently operate?"},
+  {"split":"calibration","expected":"WEB_FALLBACK","query":"What is the release date of the latest version of FFmpeg?"},
+  {"split":"holdout","expected":"INTERNAL_RAG","query":"What is the StageSignal staging access token lifespan?"},
+  {"split":"holdout","expected":"INTERNAL_RAG","query":"How early should the StageSignal pre-event rehearsal start before doors open?"},
+  {"split":"holdout","expected":"INTERNAL_RAG","query":"What are the CPU and RAM requirements for a StageSignal Kubernetes Worker Node?"},
+  {"split":"holdout","expected":"WEB_FALLBACK","query":"What causes the Northern Lights on Earth?"},
+  {"split":"holdout","expected":"WEB_FALLBACK","query":"Who maintains the Linux kernel?"},
+  {"split":"holdout","expected":"WEB_FALLBACK","query":"Which Ubuntu LTS version is newest?"}
+]

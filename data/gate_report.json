@@ -1,0 +1,244 @@
+{
+  "threshold": 0.55,
+  "calibration": {
+    "threshold": 0.55,
+    "false_fallbacks": 0,
+    "false_fallback_rate": 0.0,
+    "missed_fallbacks": 0,
+    "missed_fallback_rate": 0.0,
+    "cases": 12,
+    "correct": 12
+  },
+  "holdout": {
+    "threshold": 0.55,
+    "false_fallbacks": 0,
+    "false_fallback_rate": 0.0,
+    "missed_fallbacks": 0,
+    "missed_fallback_rate": 0.0,
+    "cases": 6,
+    "correct": 6
+  },
+  "sweep": [
+    {
+      "threshold": 0.35,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.45,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.55,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.65,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.75,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.85,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.9,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.95,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.98,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    },
+    {
+      "threshold": 0.99,
+      "false_fallbacks": 0,
+      "false_fallback_rate": 0.0,
+      "missed_fallbacks": 0,
+      "missed_fallback_rate": 0.0,
+      "cases": 12,
+      "correct": 12
+    }
+  ],
+  "examples": [
+    {
+      "split": "calibration",
+      "expected": "INTERNAL_RAG",
+      "query": "What percentage of traffic does a StageSignal staging canary deployment start with?",
+      "transformed": "What percentage of traffic does a StageSignal staging canary deployment start with?",
+      "score": 0.9999469296792435
+    },
+    {
+      "split": "calibration",
+      "expected": "INTERNAL_RAG",
+      "query": "Which TCP port does StageSignal accept RTMPS on?",
+      "transformed": "Which TCP port does StageSignal accept RTMPS on?",
+      "score": 0.9999369618332433
+    },
+    {
+      "split": "calibration",
+      "expected": "INTERNAL_RAG",
+      "query": "What are its system requirements?",
+      "history": [
+        "Tell me about Kubernetes Worker Nodes."
+      ],
+      "transformed": "What are its system requirements? Topic: Kubernetes Worker Nodes",
+      "score": 0.999363247380245
+    },
+    {
+      "split": "calibration",
+      "expected": "INTERNAL_RAG",
+      "query": "When should I roll back a StageSignal encoder deployment for dropped frames?",
+      "transformed": "When should I roll back a StageSignal encoder deployment for dropped frames?",
+      "score": 0.9988380362415914
+    },
+    {
+      "split": "calibration",
+      "expected": "INTERNAL_RAG",
+      "query": "How long are StageSignal operational logs retained?",
+      "transformed": "How long are StageSignal operational logs retained?",
+      "score": 0.9997790461028887
+    },
+    {
+      "split": "calibration",
+      "expected": "INTERNAL_RAG",
+      "query": "How long are StageSignal staging rehearsal media files retained?",
+      "transformed": "How long are StageSignal staging rehearsal media files retained?",
+      "score": 0.9998302009554672
+    },
+    {
+      "split": "calibration",
+      "expected": "WEB_FALLBACK",
+      "query": "What is the orbital period of Neptune around the Sun?",
+      "transformed": "What is the orbital period of Neptune around the Sun?",
+      "score": 1.237740686583742e-05
+    },
+    {
+      "split": "calibration",
+      "expected": "WEB_FALLBACK",
+      "query": "Who wrote the novel Pride and Prejudice?",
+      "transformed": "Who wrote the novel Pride and Prejudice?",
+      "score": 1.6720577621080675e-05
+    },
+    {
+      "split": "calibration",
+      "expected": "WEB_FALLBACK",
+      "query": "What is the current stable version of Python?",
+      "transformed": "What is the current stable version of Python?",
+      "score": 1.1817990627491362e-05
+    },
+    {
+      "split": "calibration",
+      "expected": "WEB_FALLBACK",
+      "query": "What are the official Kubernetes version skew policy rules for kubelet?",
+      "transformed": "What are the official Kubernetes version skew policy rules for kubelet?",
+      "score": 0.0020150554510166875
+    },
+    {
+      "split": "calibration",
+      "expected": "WEB_FALLBACK",
+      "query": "How many regions does AWS currently operate?",
+      "transformed": "How many regions does AWS currently operate?",
+      "score": 2.153695000247767e-05
+    },
+    {
+      "split": "calibration",
+      "expected": "WEB_FALLBACK",
+      "query": "What is the release date of the latest version of FFmpeg?",
+      "transformed": "What is the release date of the latest version of FFmpeg?",
+      "score": 5.727961320568973e-05
+    },
+    {
+      "split": "holdout",
+      "expected": "INTERNAL_RAG",
+      "query": "What is the StageSignal staging access token lifespan?",
+      "transformed": "What is the StageSignal staging access token lifespan?",
+      "score": 0.9995558508699982
+    },
+    {
+      "split": "holdout",
+      "expected": "INTERNAL_RAG",
+      "query": "How early should the StageSignal pre-event rehearsal start before doors open?",
+      "transformed": "How early should the StageSignal pre-event rehearsal start before doors open?",
+      "score": 0.9997814360059561
+    },
+    {
+      "split": "holdout",
+      "expected": "INTERNAL_RAG",
+      "query": "What are the CPU and RAM requirements for a StageSignal Kubernetes Worker Node?",
+      "transformed": "What are the CPU and RAM requirements for a StageSignal Kubernetes Worker Node?",
+      "score": 0.9997275187688656
+    },
+    {
+      "split": "holdout",
+      "expected": "WEB_FALLBACK",
+      "query": "What causes the Northern Lights on Earth?",
+      "transformed": "What causes the Northern Lights on Earth?",
+      "score": 1.3395348566185404e-05
+    },
+    {
+      "split": "holdout",
+      "expected": "WEB_FALLBACK",
+      "query": "Who maintains the Linux kernel?",
+      "transformed": "Who maintains the Linux kernel?",
+      "score": 1.892410148598395e-05
+    },
+    {
+      "split": "holdout",
+      "expected": "WEB_FALLBACK",
+      "query": "Which Ubuntu LTS version is newest?",
+      "transformed": "Which Ubuntu LTS version is newest?",
+      "score": 1.633596269360455e-05
+    }
+  ]
+}
