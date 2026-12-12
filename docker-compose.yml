@@ -1,0 +1,12 @@
+services:
+  stagesignal:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - model-cache:/app/.model-cache
+volumes:
+  model-cache:

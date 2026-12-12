@@ -1,0 +1,23 @@
+[project]
+name = "production-rag-pipeline"
+version = "0.1.0"
+description = "StageSignal production RAG course project"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "beautifulsoup4>=4.13,<5",
+  "ddgs>=9,<10",
+  "faiss-cpu>=1.10,<2",
+  "httpx[socks]>=0.28,<1",
+  "numpy>=1.26,<3",
+  "onnxruntime>=1.21,<2",
+  "pydantic>=2.10,<3",
+  "python-dotenv>=1,<2",
+  "rank-bm25>=0.2,<1",
+  "streamlit>=1.42,<2",
+  "tokenizers>=0.21,<1",
+]
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
