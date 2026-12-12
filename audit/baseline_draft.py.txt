@@ -1,0 +1,11 @@
+# Initial review sketch. This file is not part of the runtime.
+def draft_route(query, history, rewriter, retrieve, cross_encoder, web, generate):
+    rewritten = rewriter(query, history)
+    candidates = retrieve(rewritten, k=20)
+    ranked = sorted(cross_encoder(rewritten, candidates), reverse=True)
+    confidence = ranked[0][0]
+    evidence = [passage for _, passage in ranked[:5]]
+    if confidence < 0.55:
+        evidence = web(rewritten)
+    return generate("Answer the question using these passages:\n"
+                    + "\n".join(evidence) + "\nQuestion: " + rewritten)
